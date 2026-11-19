@@ -150,6 +150,14 @@ form.req button:hover{background:#00843d}
 #boring li{margin-bottom:4px}
 #boring li span{color:#666}
 #boring p{margin:0 0 10px}
+@media (max-width:700px){
+  .hero .time{left:12px!important;right:12px!important;bottom:14px!important;transform:none!important;justify-content:center;gap:8px}
+  .hero .time .tl{display:none}
+  .hero .time .clock{font-size:16px;min-width:0;margin-right:4px}
+  .hero .tslide{width:min(200px,52vw)!important}
+  .hero .namebtns{left:12px!important;right:12px!important;bottom:68px!important;max-width:none!important;justify-content:center}
+  .hero .hint{display:none}
+}
 </style>
 </head>
 <body>
@@ -162,14 +170,14 @@ form.req button:hover{background:#00843d}
     <div class="hint" id="hint">Tap the windows to switch the lights. Drag the sky to change the time.</div>
     <div class="namebtns" id="namebtns"><button id="bLife">Game of Life</button><button id="bWrite">Write a message</button><button id="bReset">Reset</button>
       <form id="msgForm" class="msg"><input id="msgIn" maxlength="9" autocomplete="off" placeholder="GO SOX" aria-label="Message for the windows"><button>Light it</button></form></div>
-    <div class="time"><span class="clock" id="clock">12:00 AM</span><span>Noon</span><span class="tslide" id="tslide"><span class="rail"><i id="tfill"></i></span><input type="range" id="tod" min="0" max="1000" value="1000" aria-label="Time of day"><span class="tag" id="ttag">drag<br>me</span></span><span>Midnight</span></div>
+    <div class="time"><span class="clock" id="clock">12:00 AM</span><span class="tl">Noon</span><span class="tslide" id="tslide"><span class="rail"><i id="tfill"></i></span><input type="range" id="tod" min="0" max="1000" value="1000" aria-label="Time of day"><span class="tag" id="ttag">drag<br>me</span></span><span class="tl">Midnight</span></div>
   </section>
   <div id="pages"></div>
 </div>
 <div id="boring" class="view">
   <h1>Siv Reth</h1>
   <div class="sub">Electrical Engineering student, Bunker Hill Community College</div>
-  <div class="bl"><a href="https://siv-awr.xyz" target="_blank" rel="noopener">View my photography portfolio</a><a href="mailto:sivchoureth@gmail.com">sivchoureth@gmail.com</a></div>
+  <div class="bl"><a href="https://siv-awr.xyz" target="_blank" rel="noopener">View my photography portfolio</a><a href="https://www.linkedin.com/in/screth/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:sivchoureth@gmail.com">sivchoureth@gmail.com</a></div>
   <p>Most of my time goes into circuitry, film &amp; digital photography.</p>
   <h2>Projects</h2>
   <ul><li><a href="https://sivchou.github.io/Traverse-/" target="_blank" rel="noopener">Traverse</a> (NASA Space Apps Challenge, Honorable Mention)</li><li>Arduino light meter</li><li>Remote-controlled catamaran</li><li>Websites &amp; photos for small businesses</li></ul>
@@ -186,7 +194,7 @@ const item=(t,yr,p,m)=>`<article class="item fade"><h3>${t}<span>${yr}</span></h
 const STOPS=[
  {id:"about",name:"About",html:`<h2 class="fade">About</h2>
    <p class="fade">I study Electrical Engineering at Bunker Hill CC. Most of my time goes into circuitry, film &amp; digital photography. I like building. Where I want to go next is the place those interests meet: sensors, instrumentation and imaging.</p>
-   <p class="links fade"><a href="mailto:sivchoureth@gmail.com">sivchoureth@gmail.com</a><a href="https://siv-awr.xyz" target="_blank" rel="noopener">Photography Portfolio</a><a href="#" id="resumeLink" aria-expanded="false" aria-controls="reqWrap">Résumé</a></p>
+   <p class="links fade"><a href="mailto:sivchoureth@gmail.com">sivchoureth@gmail.com</a><a href="https://www.linkedin.com/in/screth/" target="_blank" rel="noopener">LinkedIn</a><a href="https://siv-awr.xyz" target="_blank" rel="noopener">Photography Portfolio</a><a href="#" id="resumeLink" aria-expanded="false" aria-controls="reqWrap">Résumé</a></p>
    <div class="reqwrap" id="reqWrap"><div><p style="margin-top:14px">Leave your details and I'll send it over.</p><form class="req" id="req" novalidate>
      <label>Name<input id="rqName" autocomplete="name"></label>
      <label>Email<input id="rqEmail" type="email" autocomplete="email"></label>
